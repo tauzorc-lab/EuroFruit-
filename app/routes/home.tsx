@@ -7,6 +7,7 @@ import { Rodape } from "../components/rodape/Rodape";
 import { SecaoFrutas } from "../components/frutas/SecaoFrutas";
 import { SecaoQualidade } from "../components/qualidade/SecaoQualidade";
 import { SecaoDimensoes } from "../components/dimensoes/SecaoDimensoes";
+import { SecaoFaq } from "~/components/faq/secaoFaq";
 
 
 const SITE_URL = "https://eurofrut.vercel.app";
@@ -44,7 +45,8 @@ export default function Home() {
       <SecaoFrutas />
       <SecaoQualidade />
       <SecaoDimensoes />
-      <Formulario />
+      <SecaoFaq/>
+      <Formulario/>
       <BotaoWhatsApp />
       <Rodape />
       <VoltarAoTopo />
