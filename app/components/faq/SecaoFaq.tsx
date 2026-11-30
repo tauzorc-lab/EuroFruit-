@@ -18,13 +18,13 @@ export function SecaoFaq() {
           <p
             className="font-bold"
             style={{
-                color: "var(--texto-escuro)",
-                fontSize: "clamp(1.25rem, 2.1vw, 2.375rem)",
-                letterSpacing: "-0.05em",
+              color: "var(--texto-escuro)",
+              fontSize: "clamp(1.25rem, 2.1vw, 2.375rem)",
+              letterSpacing: "-0.05em",
             }}
-            >
-                Para quem produz
-            </p>
+          >
+            Para quem produz
+          </p>
           <h2
             id="titulo-faq"
             className="mt-2 font-bold text-white"
@@ -35,16 +35,16 @@ export function SecaoFaq() {
           <p className="mt-6 text-white" style={{ fontSize: "clamp(1rem, 1.5vw, 1.75rem)" }}>
             {introFaq}
           </p>
-          <div className="mt-8 flex flex-wrap gap-4">
-            <div className="mt-8 flex flex-wrap gap-4">
-             <Botao text="Calendário de safra" tamanho="faq" href="#safra" />
-                <Botao
-                    text="Solicitar visita técnica"
-                    tamanho="faq"
-                    variante="secundario"
-                    href="#cotacao"
-                />
-            </div>
+
+          {/* No celular os dois botões ficam lado a lado (fonte menor, texto quebra em 2 linhas) */}
+          <div className="mt-8 flex flex-nowrap gap-2 max-md:[--btn-faq-fonte:0.9375rem] max-md:[&>*]:flex-1 md:flex-wrap md:gap-4">
+            <Botao text="Calendário de safra" tamanho="faq" href="#safra" />
+            <Botao
+              text="Solicitar visita técnica"
+              tamanho="faq"
+              variante="secundario"
+              href="#cotacao"
+            />
           </div>
         </div>
 
@@ -84,10 +84,10 @@ export function SecaoFaq() {
                   hidden={!isOpen}
                   className="pb-6 font-normal text-white"
                   style={{
-                  fontSize: "var(--card-faq-corpo-linha)",
-                  lineHeight: 1.05,
-                  letterSpacing: "-0.03em",
-                        }}
+                    fontSize: "var(--card-faq-corpo-linha)",
+                    lineHeight: 1.05,
+                    letterSpacing: "-0.03em",
+                  }}
                 >
                   {p.resposta}
                 </div>
