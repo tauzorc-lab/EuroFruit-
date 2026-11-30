@@ -31,10 +31,10 @@ export default function Hero() {
         </p>
 
         <div className="flex flex-col sm:flex-row items-center justify-center gap-3.5 sm:gap-6">
-          <a href="#orcamento" className="w-full sm:w-auto bg-[#eb8328] hover:bg-[#d9721b] text-white font-medium text-[15px] sm:text-lg md:text-[21px] px-6 sm:px-10 md:px-12 py-3.5 sm:py-4 md:py-[19px] rounded-full shadow-[0_8px_20px_rgba(0,0,0,0.22)] transition duration-200 text-center">
+          <a href="#cotacao" className="w-full sm:w-auto bg-[#eb8328] hover:bg-[#d9721b] text-white font-medium text-[15px] sm:text-lg md:text-[21px] px-6 sm:px-10 md:px-12 py-3.5 sm:py-4 md:py-[19px] rounded-full shadow-[0_8px_20px_rgba(0,0,0,0.22)] transition duration-200 text-center">
             Solicitar orçamento
           </a>
-          <a href="#fornecer" className="w-full sm:w-auto bg-[#e3ede2] hover:bg-[#d5e3d3] text-[#1a291e] font-medium text-[15px] sm:text-lg md:text-[21px] px-6 sm:px-10 md:px-12 py-3.5 sm:py-4 md:py-[19px] rounded-full shadow-[0_8px_20px_rgba(0,0,0,0.22)] transition duration-200 text-center">
+          <a href="#persona" className="w-full sm:w-auto bg-[#e3ede2] hover:bg-[#d5e3d3] text-[#1a291e] font-medium text-[15px] sm:text-lg md:text-[21px] px-6 sm:px-10 md:px-12 py-3.5 sm:py-4 md:py-[19px] rounded-full shadow-[0_8px_20px_rgba(0,0,0,0.22)] transition duration-200 text-center">
             Sou produtor, quero fornecer
           </a>
         </div>
