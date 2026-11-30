@@ -5,7 +5,7 @@ export const introFaq =
   "Antes de decidir, produtores costumam validar legitimidade, operação, prazos e risco — muitas vezes conversando com outros produtores antes mesmo de acessar o site. Estas respostas existem para confirmar o que a conversa informal já indicou.";
 
 // PENDENTE: o print só mostra a resposta da 1ª pergunta. Peça as outras ao cliente/Figma.
-export const perguntas: PerguntaFaq[] = [
+export const perguntas: PerguntaFaq[] = [ 
   {
     id: "quem-e",
     pergunta: "Quem é a EuroFrut?",
