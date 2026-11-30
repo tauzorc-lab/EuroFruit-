@@ -4,12 +4,13 @@ import VoltarAoTopo from "../components/VoltarAoTopo";
 import { Formulario } from "../components/formulario/Formulario";
 import { BotaoWhatsApp } from "../components/BotaoWhatsApp";
 import { Rodape } from "../components/rodape/Rodape";
+import { SecaoPersona } from "../components/persona/SecaoPersona";
 import { SecaoFrutas } from "../components/frutas/SecaoFrutas";
+import { SecaoFluxo } from "../components/fluxo/SecaoFluxo";
 import { SecaoQualidade } from "../components/qualidade/SecaoQualidade";
 import { SecaoDimensoes } from "../components/dimensoes/SecaoDimensoes";
-import { SecaoFaq } from "~/components/faq/SecaoFaq";
+import { SecaoFaq } from "~/components/faq/secaoFaq";
 import { SecaoHistoria } from "~/components/historia/SecaoHistoria";
-
 
 const SITE_URL = "https://eurofrut.vercel.app";
 
@@ -43,7 +44,9 @@ export default function Home() {
     <main className="w-full min-h-screen bg-white">
       <Header />
 
+      <SecaoPersona />
       <SecaoFrutas />
+      <SecaoFluxo />
       <SecaoQualidade />
       <SecaoDimensoes />
       <SecaoHistoria/>
