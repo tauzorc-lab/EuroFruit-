@@ -9,6 +9,7 @@ import { SecaoFrutas } from "../components/frutas/SecaoFrutas";
 import { SecaoFluxo } from "../components/fluxo/SecaoFluxo";
 import { SecaoQualidade } from "../components/qualidade/SecaoQualidade";
 import { SecaoDimensoes } from "../components/dimensoes/SecaoDimensoes";
+import { SecaoFaq } from "~/components/faq/secaoFaq";
 
 
 const SITE_URL = "https://eurofrut.vercel.app";
@@ -48,7 +49,8 @@ export default function Home() {
       <SecaoFluxo />
       <SecaoQualidade />
       <SecaoDimensoes />
-      <Formulario />
+      <SecaoFaq/>
+      <Formulario/>
       <BotaoWhatsApp />
       <Rodape />
       <VoltarAoTopo />

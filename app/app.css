@@ -129,6 +129,9 @@
   --card-qualidade-gap-y: clamp(3rem, 4.89vw, 5.5rem);        /* inclui a metade do ícone que sai para fora */
 
   /* ===== Card do FAQ ===== */
+
+    /* ===== Seção FAQ ===== */
+  --faq-fundo: #36704A;
   --card-faq-largura: 52.4375rem;                             /* 839px */
   --card-faq-raio: clamp(2rem, 3.78vw, 4.25rem);
   --card-faq-bg: #538960;
