@@ -9,7 +9,7 @@ import { SecaoFrutas } from "../components/frutas/SecaoFrutas";
 import { SecaoFluxo } from "../components/fluxo/SecaoFluxo";
 import { SecaoQualidade } from "../components/qualidade/SecaoQualidade";
 import { SecaoDimensoes } from "../components/dimensoes/SecaoDimensoes";
-import { SecaoFaq } from "~/components/faq/secaoFaq";
+import { SecaoFaq } from "../components/faq/SecaoFaq";
 import { SecaoHistoria } from "~/components/historia/SecaoHistoria";
 
 const SITE_URL = "https://eurofrut.vercel.app";
