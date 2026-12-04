@@ -1,21 +1,44 @@
 # EUROFRUT
 
-Site institucional da EUROFRUT: frutas para mercado interno e exportação, com seleção, classificação e rastreabilidade. O visitante conhece os produtos, vê o calendário de safra e solicita uma cotação.
+Site institucional oficial da **EUROFRUT**, empresa de frutas para o mercado interno e para exportação, com foco em seleção, classificação e rastreabilidade. Desenvolvido durante o Programa de Residência Tecnológica do Porto Digital.
 
-**Stack:** React Router v7 (modo framework, com SSR), TypeScript e Tailwind CSS v4. Hospedagem na Vercel.
+- Site de teste: https://eurofrut.vercel.app
+- Protótipo no Figma: https://www.figma.com/proto/KsoTtE1wciLwLmOmq0ws1i/Eurofrut
 
-## Links
+## Objetivo
 
-| O quê | Link |
-| --- | --- |
-| Protótipo no Figma | `https://www.figma.com/proto/KsoTtE1wciLwLmOmq0ws1i/Eurofrut?node-id=4-2&starting-point-node-id=4%3A2&t=qGqsF4CVE8NjQop4-1` |
-| Site de teste (Vercel) | `https://eurofrut.vercel.app` |
+- Apresentar a empresa, sua história e seus diferenciais de qualidade.
+- Mostrar o catálogo de frutas, separado por mercado interno e exportação.
+- Informar a disponibilidade sazonal pelo calendário de safra.
+- Levar o visitante ao contato comercial, com solicitação de cotação e de visita.
+- Atender dois públicos: compradores e produtores.
+
+## Seções da página
+
+| Seção | Descrição |
+|---|---|
+| Header e Hero | Navegação, menu mobile e chamada principal |
+| Frutas | Catálogo com filtros por mercado interno e exportação |
+| Qualidade | Seleção, classificação e rastreabilidade |
+| Sou comprador / Sou produtor | Direciona cada público |
+| Fluxo campo até o porto | Mostra o caminho do produto |
+| História | Trajetória da empresa |
+| FAQ | Perguntas frequentes, com botões de calendário e de solicitar visita |
+| Calendário de safra e cotação | Disponibilidade e contato comercial |
+
+## Tecnologias
+
+- React Router v7 (modo framework, com SSR)
+- TypeScript
+- Tailwind CSS v4
+- Vercel (deploy)
+- Figma (design)
 
 ## Requisitos
 
-- [Git](https://git-scm.com/)
-- [Node.js](https://nodejs.org/) versão LTS
-- [VS Code](https://code.visualstudio.com/) (recomendado: extensão Tailwind CSS IntelliSense)
+- Git
+- Node.js (versão LTS)
+- VS Code (recomendado, com a extensão Tailwind CSS IntelliSense)
 
 Para conferir a instalação:
 
@@ -24,83 +47,59 @@ git --version
 node --version
 ```
 
-## Como rodar
+## Como rodar localmente
 
 ```bash
-git clone <URL_DO_REPOSITORIO>
-cd <NOME_DA_PASTA>
+git clone https://github.com/joaovictortvs/eurofrut.git
+cd eurofrut
 npm install
 npm run dev
 ```
 
-Abra o endereço que aparecer no terminal (normalmente `http://localhost:5173`).
+Abra o endereço exibido no terminal (normalmente `http://localhost:5173`).
 
-Outros comandos:
-
-| Comando | O que faz |
-| --- | --- |
+| Comando | Função |
+|---|---|
+| `npm run dev` | Inicia o servidor de desenvolvimento |
 | `npm run build` | Gera a versão de produção |
-| `npm run typecheck` | Verifica os tipos do TypeScript |
 
-## Estrutura
+## Variáveis de ambiente, chaves de API e serviços de IA
 
-```
-app/
-  components/componentsReutilizaveis/   Botao, CampoText, Card
-  img/                                  imagens e ícones
-  routes/                               páginas (home.tsx)
-  app.css                               tokens de cor, fonte e tamanho
-  root.tsx                              layout base e página 404
-public/                                 favicon e imagem de compartilhamento
-```
+- **Variáveis obrigatórias:** nenhuma. O projeto não exige arquivo `.env` nem chaves de API para rodar ou gerar o build.
+- **Serviços de IA em tempo de execução:** o site não usa APIs de IA. Portanto, não há chaves de IA para configurar.
+- **Se novas integrações forem adicionadas** (APIs de IA, envio de formulário etc.):
+  1. Crie um arquivo `.env` na raiz do projeto (mantenha-o fora do Git, no `.gitignore`).
+  2. Nunca coloque chaves secretas no código nem em variáveis expostas ao navegador.
+  3. Cadastre as mesmas variáveis no painel da Vercel antes do deploy.
 
-Cores, fontes e medidas ficam como variáveis no `app.css`. Antes de colocar um valor fixo num componente, veja se já existe um token.
+## Uso de IA no desenvolvimento
 
-## Branches e Pull Requests
+A IA foi usada como apoio durante o desenvolvimento. A documentação está em:
 
-1. **Nunca faça commit direto na `main`.** Ela é o que vai para o ar.
-2. Atualize antes de começar:
-   ```bash
-   git checkout main
-   git pull
-   ```
-3. Crie uma branch por tarefa, com o padrão `feature/nome-da-tarefa` (exemplos: `feature/seo`, `feature/campo-texto`). Para correções, use `fix/nome-do-problema`.
-   ```bash
-   git checkout -b feature/nome-da-tarefa
-   ```
-4. Faça commits pequenos, com mensagem que diga o que mudou (ex.: `Adiciona estado de erro no CampoText`).
-5. Envie a branch e abra o Pull Request para a `main`:
-   ```bash
-   git push -u origin feature/nome-da-tarefa
-   ```
-6. No PR, descreva o que foi feito e, se mudou a aparência, anexe um print.
-7. Peça revisão de pelo menos uma pessoa da equipe. Só faça o merge depois da aprovação e com `npm run build` passando.
-8. Depois do merge, apague a branch e volte a atualizar a `main`.
-9. Se houver conflito, resolva na sua branch (`git pull origin main`) antes de pedir a revisão.
+- [`docs/IA.md`](docs/IA.md): ferramentas de IA usadas, contexto de uso e prompts centrais.
+- [`docs/PROMPTS.md`](docs/PROMPTS.md): histórico cronológico dos prompts, ligado aos PRs e commits.
+- [`docs/PROMPTS_QUE_FALHARAM.md`](docs/PROMPTS_QUE_FALHARAM.md): prompts que falharam, como foram ajustados e como validamos o resultado.
 
-## IDs das seções
+## Fluxo de desenvolvimento
 
-Use estes IDs nas seções da página. Eles servem para os links do menu e do rodapé (`href="#id"`) e para a equipe falar da mesma coisa.
+1. Cada tarefa é um card no Trello, atribuído a um dev.
+2. O dev cria uma branch própria: `feature/nome` ou `fix/nome`.
+3. Os commits seguem o padrão Conventional Commits (`feat`, `fix`, `style`, `docs`).
+4. O dev abre um Pull Request para a `main`, registrando no mesmo PR os prompts de IA usados em `docs/PROMPTS.md`.
+5. Cada PR gera um preview na Vercel, que a equipe revisa (inclusive no celular) antes do merge.
 
-> Confirme a lista com o `home.tsx` e ajuste se algum ID for diferente.
+## Equipe
 
-| ID | Seção |
-| --- | --- |
-| `inicio` | Topo da página (hero) |
-| `perfis` | "Sou Comprador" e "Sou Produtor" |
-| `frutas` | Catálogo de frutas |
-| `qualidade` | Seleção, classificação e rastreabilidade |
-| `safra` | Calendário de safra |
-| `faq` | Perguntas frequentes |
-| `cotacao` | Formulário de cotação |
-| `rodape` | Rodapé |
+| Integrante | Responsabilidade |
+|---|---|
+| joaovictortvs | Mantenedor; seções História e FAQ |
+| pierremeloo | Seções Sou comprador/Produtor e fluxo campo até o porto |
+| igor1209 | Filtros por mercado e novas frutas |
+| cms7-bot | Ajustes de tipografia na seção de qualidade |
+| Cdsilva-dev | Menu mobile (Header) e âncoras do hero |
+| danianjosm | Formulário, rodapé, botão flutuante |
 
-Exemplo:
+## Pendências
 
-```tsx
-<section id="frutas">...</section>
-```
-
-## Deploy
-
-A Vercel publica sozinha: cada Pull Request gera um link de pré-visualização e a `main` atualiza o site de produção.
+- Completar os dados de Melão, Melancia e Goiaba (foto, descrição, embalagem e disponibilidade).
+- Definir o domínio de produção.
